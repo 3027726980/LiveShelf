@@ -1,0 +1,57 @@
+# Local settings, archive records and secrets
+preferences.ini
+.liveshelf/
+.env
+.env.*
+*.log
+*.bak
+*.pem
+*.key
+
+# Python, editors and local builds
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+/build/
+/dist/
+/_internal/
+*.spec
+*.exe
+*.zip
+*.tgz
+Thumbs.db
+Desktop.ini
+
+# Generated application icon and downloaded tools
+/tools/liveshelf.ico
+/tools/exiftool_files/
+/tools/exiftool-LICENSE.txt
+/tools/exiftool-README.txt
+
+# Local photos, videos and sidecars
+*.heic
+*.heif
+*.jpg
+*.jpeg
+*.png
+*.dng
+*.tif
+*.tiff
+*.webp
+*.avif
+*.gif
+*.bmp
+*.mov
+*.mp4
+*.m4v
+*.avi
+*.mkv
+*.3gp
+*.aae
+*.aee
+*.xmp
